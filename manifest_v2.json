@@ -33,10 +33,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.11.4",
-      "file_name": "downloads/com.wristnote.band.release.0.11.4.rpk",
-      "versionCode": 28,
+      "version": "0.11.5",
+      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
+      "versionCode": 29,
       "updatelogs": [
+        {
+          "version": "0.11.5",
+          "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
+        },
         {
           "version": "0.11.4",
           "content": "实验功能里新增「伪装模式」：打开后别人点开腕记看着是空的，搜索也搜不到；连点首页标题 5 下（或长按标题）才显示记事，退出再打开又会藏起来。\n每个页面少占一些内存。\n修复：9 Pro 和方屏手表上没有记事时，图标压住「新建」按钮、点不动。"
@@ -80,10 +84,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.11.4",
-      "file_name": "downloads/com.wristnote.band.release.0.11.4.rpk",
-      "versionCode": 28,
+      "version": "0.11.5",
+      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
+      "versionCode": 29,
       "updatelogs": [
+        {
+          "version": "0.11.5",
+          "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
+        },
         {
           "version": "0.11.4",
           "content": "实验功能里新增「伪装模式」：打开后别人点开腕记看着是空的，搜索也搜不到；连点首页标题 5 下（或长按标题）才显示记事，退出再打开又会藏起来。\n每个页面少占一些内存。\n修复：9 Pro 和方屏手表上没有记事时，图标压住「新建」按钮、点不动。"
@@ -127,10 +135,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.11.4",
-      "file_name": "downloads/com.wristnote.band.release.0.11.4.rpk",
-      "versionCode": 28,
+      "version": "0.11.5",
+      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
+      "versionCode": 29,
       "updatelogs": [
+        {
+          "version": "0.11.5",
+          "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
+        },
         {
           "version": "0.11.4",
           "content": "实验功能里新增「伪装模式」：打开后别人点开腕记看着是空的，搜索也搜不到；连点首页标题 5 下（或长按标题）才显示记事，退出再打开又会藏起来。\n每个页面少占一些内存。\n修复：9 Pro 和方屏手表上没有记事时，图标压住「新建」按钮、点不动。"
@@ -174,10 +186,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.11.4",
-      "file_name": "downloads/com.wristnote.band.release.0.11.4.rpk",
-      "versionCode": 28,
+      "version": "0.11.5",
+      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
+      "versionCode": 29,
       "updatelogs": [
+        {
+          "version": "0.11.5",
+          "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
+        },
         {
           "version": "0.11.4",
           "content": "实验功能里新增「伪装模式」：打开后别人点开腕记看着是空的，搜索也搜不到；连点首页标题 5 下（或长按标题）才显示记事，退出再打开又会藏起来。\n每个页面少占一些内存。\n修复：9 Pro 和方屏手表上没有记事时，图标压住「新建」按钮、点不动。"
@@ -221,10 +237,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.11.4",
-      "file_name": "downloads/com.wristnote.band.release.0.11.4.rpk",
-      "versionCode": 28,
+      "version": "0.11.5",
+      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
+      "versionCode": 29,
       "updatelogs": [
+        {
+          "version": "0.11.5",
+          "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
+        },
         {
           "version": "0.11.4",
           "content": "实验功能里新增「伪装模式」：打开后别人点开腕记看着是空的，搜索也搜不到；连点首页标题 5 下（或长按标题）才显示记事，退出再打开又会藏起来。\n每个页面少占一些内存。\n修复：9 Pro 和方屏手表上没有记事时，图标压住「新建」按钮、点不动。"
@@ -268,10 +288,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.11.4",
-      "file_name": "downloads/com.wristnote.band.release.0.11.4.rpk",
-      "versionCode": 28,
+      "version": "0.11.5",
+      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
+      "versionCode": 29,
       "updatelogs": [
+        {
+          "version": "0.11.5",
+          "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
+        },
         {
           "version": "0.11.4",
           "content": "实验功能里新增「伪装模式」：打开后别人点开腕记看着是空的，搜索也搜不到；连点首页标题 5 下（或长按标题）才显示记事，退出再打开又会藏起来。\n每个页面少占一些内存。\n修复：9 Pro 和方屏手表上没有记事时，图标压住「新建」按钮、点不动。"
@@ -315,10 +339,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.11.4",
-      "file_name": "downloads/com.wristnote.band.release.0.11.4.rpk",
-      "versionCode": 28,
+      "version": "0.11.5",
+      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
+      "versionCode": 29,
       "updatelogs": [
+        {
+          "version": "0.11.5",
+          "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
+        },
         {
           "version": "0.11.4",
           "content": "实验功能里新增「伪装模式」：打开后别人点开腕记看着是空的，搜索也搜不到；连点首页标题 5 下（或长按标题）才显示记事，退出再打开又会藏起来。\n每个页面少占一些内存。\n修复：9 Pro 和方屏手表上没有记事时，图标压住「新建」按钮、点不动。"
@@ -362,10 +390,14 @@
       ]
     },
     "xmrw5": {
-      "version": "0.11.4",
-      "file_name": "downloads/com.wristnote.band.release.0.11.4.rpk",
-      "versionCode": 28,
+      "version": "0.11.5",
+      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
+      "versionCode": 29,
       "updatelogs": [
+        {
+          "version": "0.11.5",
+          "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
+        },
         {
           "version": "0.11.4",
           "content": "实验功能里新增「伪装模式」：打开后别人点开腕记看着是空的，搜索也搜不到；连点首页标题 5 下（或长按标题）才显示记事，退出再打开又会藏起来。\n每个页面少占一些内存。\n修复：9 Pro 和方屏手表上没有记事时，图标压住「新建」按钮、点不动。"
@@ -409,10 +441,14 @@
       ]
     },
     "xmrw6": {
-      "version": "0.11.4",
-      "file_name": "downloads/com.wristnote.band.release.0.11.4.rpk",
-      "versionCode": 28,
+      "version": "0.11.5",
+      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
+      "versionCode": 29,
       "updatelogs": [
+        {
+          "version": "0.11.5",
+          "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
+        },
         {
           "version": "0.11.4",
           "content": "实验功能里新增「伪装模式」：打开后别人点开腕记看着是空的，搜索也搜不到；连点首页标题 5 下（或长按标题）才显示记事，退出再打开又会藏起来。\n每个页面少占一些内存。\n修复：9 Pro 和方屏手表上没有记事时，图标压住「新建」按钮、点不动。"
@@ -456,10 +492,14 @@
       ]
     },
     "xmws5": {
-      "version": "0.11.4",
-      "file_name": "downloads/com.wristnote.band.release.0.11.4.rpk",
-      "versionCode": 28,
+      "version": "0.11.5",
+      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
+      "versionCode": 29,
       "updatelogs": [
+        {
+          "version": "0.11.5",
+          "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
+        },
         {
           "version": "0.11.4",
           "content": "实验功能里新增「伪装模式」：打开后别人点开腕记看着是空的，搜索也搜不到；连点首页标题 5 下（或长按标题）才显示记事，退出再打开又会藏起来。\n每个页面少占一些内存。\n修复：9 Pro 和方屏手表上没有记事时，图标压住「新建」按钮、点不动。"
