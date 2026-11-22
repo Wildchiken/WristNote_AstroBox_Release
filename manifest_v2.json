@@ -33,10 +33,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.11.5",
-      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
-      "versionCode": 29,
+      "version": "0.11.6",
+      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "0.11.6",
+          "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
+        },
         {
           "version": "0.11.5",
           "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
@@ -84,10 +88,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.11.5",
-      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
-      "versionCode": 29,
+      "version": "0.11.6",
+      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "0.11.6",
+          "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
+        },
         {
           "version": "0.11.5",
           "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
@@ -135,10 +143,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.11.5",
-      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
-      "versionCode": 29,
+      "version": "0.11.6",
+      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "0.11.6",
+          "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
+        },
         {
           "version": "0.11.5",
           "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
@@ -186,10 +198,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.11.5",
-      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
-      "versionCode": 29,
+      "version": "0.11.6",
+      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "0.11.6",
+          "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
+        },
         {
           "version": "0.11.5",
           "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
@@ -237,10 +253,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.11.5",
-      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
-      "versionCode": 29,
+      "version": "0.11.6",
+      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "0.11.6",
+          "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
+        },
         {
           "version": "0.11.5",
           "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
@@ -288,10 +308,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.11.5",
-      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
-      "versionCode": 29,
+      "version": "0.11.6",
+      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "0.11.6",
+          "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
+        },
         {
           "version": "0.11.5",
           "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
@@ -339,10 +363,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.11.5",
-      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
-      "versionCode": 29,
+      "version": "0.11.6",
+      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "0.11.6",
+          "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
+        },
         {
           "version": "0.11.5",
           "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
@@ -390,10 +418,14 @@
       ]
     },
     "xmrw5": {
-      "version": "0.11.5",
-      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
-      "versionCode": 29,
+      "version": "0.11.6",
+      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "0.11.6",
+          "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
+        },
         {
           "version": "0.11.5",
           "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
@@ -441,10 +473,14 @@
       ]
     },
     "xmrw6": {
-      "version": "0.11.5",
-      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
-      "versionCode": 29,
+      "version": "0.11.6",
+      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "0.11.6",
+          "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
+        },
         {
           "version": "0.11.5",
           "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
@@ -492,10 +528,14 @@
       ]
     },
     "xmws5": {
-      "version": "0.11.5",
-      "file_name": "downloads/com.wristnote.band.release.0.11.5.rpk",
-      "versionCode": 29,
+      "version": "0.11.6",
+      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "0.11.6",
+          "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
+        },
         {
           "version": "0.11.5",
           "content": "修复：手环 9 Pro / 10 Pro 用全键盘时，第二、三排键之间有一条横线，底下的位置条滑过一次就花掉、滑到最右也不变白。"
