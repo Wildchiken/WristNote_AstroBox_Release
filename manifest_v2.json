@@ -3,7 +3,7 @@
     "id": "com.wristnote.band",
     "restype": "quick_app",
     "name": "腕记",
-    "description": "小米手环上能真正打字的记事本。\n\n- 两套键盘：默认全键盘（喵喵输入法），也可以换成九宫格\n- 九宫格支持简拼（J T 就是「今天」）\n- 两套键盘都会学习：选过的词排前面，上屏后给出联想词和常用标点\n- 搜索标题和正文；三种排序；实验功能里有分类\n- 点文字挪光标、撤销、自动保存，写到一半没电也不会丢\n- 英文、数字、标点\n- 导出：二维码扫码带走；配合 AstroBox 插件「腕记同步」，能在手机上读取、复制、导出 Markdown，也能把手机上写好的发到手环\n- 记事只存在手环本机，不联网\n\n适配小米手环 9 / 9 Pro / 10 / 10 NFC / 10 Pro / 11 / 11 NFC，以及 REDMI Watch 5 / 6、Xiaomi Watch S5，同一个安装包按屏幕自适应。每种屏幕都有全键盘和九宫格，在设置里切换。手环 11 在真机上验证过，其余机型在官方模拟器的对应屏幕上验证过。全键盘来自 NEORUAA 的 Vela_input_method（MIT）。",
+    "description": "小米手环上能真正打字的记事本。\n\n- 两套键盘：默认全键盘（喵喵输入法），也可以换成九宫格\n- 九宫格支持简拼（J T 就是「今天」）\n- 两套键盘都会学习：选过的词排前面，上屏后给出联想词和常用标点\n- 搜索标题和正文；三种排序；实验功能里有分类、伪装模式、日文键盘\n- 点文字或按住滑动挪光标、撤销、自动保存，写到一半没电也不会丢\n- 英文、数字、标点\n- 导出：二维码扫码带走；配合 AstroBox 插件「腕记同步」，能在手机上读取、复制、导出 Markdown，也能把手机上写好的发到手环\n- 记事只存在手环本机，不联网\n\n适配小米手环 9 / 9 Pro / 10 / 10 NFC / 10 Pro / 11 / 11 NFC，以及 REDMI Watch 5 / 6、Xiaomi Watch S5，同一个安装包按屏幕自适应。每种屏幕都有全键盘和九宫格，在设置里切换。手环 11 在真机上验证过，其余机型在官方模拟器的对应屏幕上验证过。全键盘来自 NEORUAA 的 Vela_input_method（MIT）。",
     "preview": [
       "media/preview1.png",
       "media/preview2.png",
@@ -33,10 +33,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.11.6",
-      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
-      "versionCode": 30,
+      "version": "0.11.7",
+      "file_name": "downloads/com.wristnote.band.release.0.11.7.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "0.11.7",
+          "content": "优化：长记事里打字越往后越卡，现在不随字数变慢；阅读页长记事往下滑更顺；设置、实验功能页说明文字精简，滑动更流畅。\n新增：打字时按住正文稍停再左右滑，可以挪光标。\n实验功能新增「日文键盘」：全键盘的「中」键可切到「日」，打罗马音。\n「关于」页会显示上次异常退出时在哪一页，遇到闪退时方便反馈。\n安装包从 837KB 减到 779KB。"
+        },
         {
           "version": "0.11.6",
           "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
@@ -88,10 +92,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.11.6",
-      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
-      "versionCode": 30,
+      "version": "0.11.7",
+      "file_name": "downloads/com.wristnote.band.release.0.11.7.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "0.11.7",
+          "content": "优化：长记事里打字越往后越卡，现在不随字数变慢；阅读页长记事往下滑更顺；设置、实验功能页说明文字精简，滑动更流畅。\n新增：打字时按住正文稍停再左右滑，可以挪光标。\n实验功能新增「日文键盘」：全键盘的「中」键可切到「日」，打罗马音。\n「关于」页会显示上次异常退出时在哪一页，遇到闪退时方便反馈。\n安装包从 837KB 减到 779KB。"
+        },
         {
           "version": "0.11.6",
           "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
@@ -143,10 +151,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.11.6",
-      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
-      "versionCode": 30,
+      "version": "0.11.7",
+      "file_name": "downloads/com.wristnote.band.release.0.11.7.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "0.11.7",
+          "content": "优化：长记事里打字越往后越卡，现在不随字数变慢；阅读页长记事往下滑更顺；设置、实验功能页说明文字精简，滑动更流畅。\n新增：打字时按住正文稍停再左右滑，可以挪光标。\n实验功能新增「日文键盘」：全键盘的「中」键可切到「日」，打罗马音。\n「关于」页会显示上次异常退出时在哪一页，遇到闪退时方便反馈。\n安装包从 837KB 减到 779KB。"
+        },
         {
           "version": "0.11.6",
           "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
@@ -198,10 +210,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.11.6",
-      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
-      "versionCode": 30,
+      "version": "0.11.7",
+      "file_name": "downloads/com.wristnote.band.release.0.11.7.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "0.11.7",
+          "content": "优化：长记事里打字越往后越卡，现在不随字数变慢；阅读页长记事往下滑更顺；设置、实验功能页说明文字精简，滑动更流畅。\n新增：打字时按住正文稍停再左右滑，可以挪光标。\n实验功能新增「日文键盘」：全键盘的「中」键可切到「日」，打罗马音。\n「关于」页会显示上次异常退出时在哪一页，遇到闪退时方便反馈。\n安装包从 837KB 减到 779KB。"
+        },
         {
           "version": "0.11.6",
           "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
@@ -253,10 +269,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.11.6",
-      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
-      "versionCode": 30,
+      "version": "0.11.7",
+      "file_name": "downloads/com.wristnote.band.release.0.11.7.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "0.11.7",
+          "content": "优化：长记事里打字越往后越卡，现在不随字数变慢；阅读页长记事往下滑更顺；设置、实验功能页说明文字精简，滑动更流畅。\n新增：打字时按住正文稍停再左右滑，可以挪光标。\n实验功能新增「日文键盘」：全键盘的「中」键可切到「日」，打罗马音。\n「关于」页会显示上次异常退出时在哪一页，遇到闪退时方便反馈。\n安装包从 837KB 减到 779KB。"
+        },
         {
           "version": "0.11.6",
           "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
@@ -308,10 +328,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.11.6",
-      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
-      "versionCode": 30,
+      "version": "0.11.7",
+      "file_name": "downloads/com.wristnote.band.release.0.11.7.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "0.11.7",
+          "content": "优化：长记事里打字越往后越卡，现在不随字数变慢；阅读页长记事往下滑更顺；设置、实验功能页说明文字精简，滑动更流畅。\n新增：打字时按住正文稍停再左右滑，可以挪光标。\n实验功能新增「日文键盘」：全键盘的「中」键可切到「日」，打罗马音。\n「关于」页会显示上次异常退出时在哪一页，遇到闪退时方便反馈。\n安装包从 837KB 减到 779KB。"
+        },
         {
           "version": "0.11.6",
           "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
@@ -363,10 +387,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.11.6",
-      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
-      "versionCode": 30,
+      "version": "0.11.7",
+      "file_name": "downloads/com.wristnote.band.release.0.11.7.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "0.11.7",
+          "content": "优化：长记事里打字越往后越卡，现在不随字数变慢；阅读页长记事往下滑更顺；设置、实验功能页说明文字精简，滑动更流畅。\n新增：打字时按住正文稍停再左右滑，可以挪光标。\n实验功能新增「日文键盘」：全键盘的「中」键可切到「日」，打罗马音。\n「关于」页会显示上次异常退出时在哪一页，遇到闪退时方便反馈。\n安装包从 837KB 减到 779KB。"
+        },
         {
           "version": "0.11.6",
           "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
@@ -418,10 +446,14 @@
       ]
     },
     "xmrw5": {
-      "version": "0.11.6",
-      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
-      "versionCode": 30,
+      "version": "0.11.7",
+      "file_name": "downloads/com.wristnote.band.release.0.11.7.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "0.11.7",
+          "content": "优化：长记事里打字越往后越卡，现在不随字数变慢；阅读页长记事往下滑更顺；设置、实验功能页说明文字精简，滑动更流畅。\n新增：打字时按住正文稍停再左右滑，可以挪光标。\n实验功能新增「日文键盘」：全键盘的「中」键可切到「日」，打罗马音。\n「关于」页会显示上次异常退出时在哪一页，遇到闪退时方便反馈。\n安装包从 837KB 减到 779KB。"
+        },
         {
           "version": "0.11.6",
           "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
@@ -473,10 +505,14 @@
       ]
     },
     "xmrw6": {
-      "version": "0.11.6",
-      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
-      "versionCode": 30,
+      "version": "0.11.7",
+      "file_name": "downloads/com.wristnote.band.release.0.11.7.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "0.11.7",
+          "content": "优化：长记事里打字越往后越卡，现在不随字数变慢；阅读页长记事往下滑更顺；设置、实验功能页说明文字精简，滑动更流畅。\n新增：打字时按住正文稍停再左右滑，可以挪光标。\n实验功能新增「日文键盘」：全键盘的「中」键可切到「日」，打罗马音。\n「关于」页会显示上次异常退出时在哪一页，遇到闪退时方便反馈。\n安装包从 837KB 减到 779KB。"
+        },
         {
           "version": "0.11.6",
           "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
@@ -528,10 +564,14 @@
       ]
     },
     "xmws5": {
-      "version": "0.11.6",
-      "file_name": "downloads/com.wristnote.band.release.0.11.6.rpk",
-      "versionCode": 30,
+      "version": "0.11.7",
+      "file_name": "downloads/com.wristnote.band.release.0.11.7.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "0.11.7",
+          "content": "优化：长记事里打字越往后越卡，现在不随字数变慢；阅读页长记事往下滑更顺；设置、实验功能页说明文字精简，滑动更流畅。\n新增：打字时按住正文稍停再左右滑，可以挪光标。\n实验功能新增「日文键盘」：全键盘的「中」键可切到「日」，打罗马音。\n「关于」页会显示上次异常退出时在哪一页，遇到闪退时方便反馈。\n安装包从 837KB 减到 779KB。"
+        },
         {
           "version": "0.11.6",
           "content": "修复：开着伪装模式时，手环息屏后再点亮，腕记全黑。\n现在息屏再亮屏还停在原来的页面；回到首页时记事照样藏起来。"
