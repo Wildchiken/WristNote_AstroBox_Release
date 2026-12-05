@@ -33,13 +33,17 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.14.0",
-      "file_name": "downloads/com.wristnote.band.release.0.14.0.rpk",
-      "versionCode": 37,
+      "version": "0.14.1",
+      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
+      "versionCode": 38,
       "updatelogs": [
         {
+          "version": "0.14.1",
+          "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
+        },
+        {
           "version": "0.14.0",
-          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事有时没存上、记事多时可能重启"
+          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事多时可能重启等问题"
         },
         {
           "version": "0.13.0",
@@ -108,13 +112,17 @@
       ]
     },
     "xmb9p": {
-      "version": "0.14.0",
-      "file_name": "downloads/com.wristnote.band.release.0.14.0.rpk",
-      "versionCode": 37,
+      "version": "0.14.1",
+      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
+      "versionCode": 38,
       "updatelogs": [
         {
+          "version": "0.14.1",
+          "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
+        },
+        {
           "version": "0.14.0",
-          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事有时没存上、记事多时可能重启"
+          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事多时可能重启等问题"
         },
         {
           "version": "0.13.0",
@@ -183,13 +191,17 @@
       ]
     },
     "xmb10": {
-      "version": "0.14.0",
-      "file_name": "downloads/com.wristnote.band.release.0.14.0.rpk",
-      "versionCode": 37,
+      "version": "0.14.1",
+      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
+      "versionCode": 38,
       "updatelogs": [
         {
+          "version": "0.14.1",
+          "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
+        },
+        {
           "version": "0.14.0",
-          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事有时没存上、记事多时可能重启"
+          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事多时可能重启等问题"
         },
         {
           "version": "0.13.0",
@@ -258,13 +270,17 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.14.0",
-      "file_name": "downloads/com.wristnote.band.release.0.14.0.rpk",
-      "versionCode": 37,
+      "version": "0.14.1",
+      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
+      "versionCode": 38,
       "updatelogs": [
         {
+          "version": "0.14.1",
+          "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
+        },
+        {
           "version": "0.14.0",
-          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事有时没存上、记事多时可能重启"
+          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事多时可能重启等问题"
         },
         {
           "version": "0.13.0",
@@ -333,13 +349,17 @@
       ]
     },
     "xmb10p": {
-      "version": "0.14.0",
-      "file_name": "downloads/com.wristnote.band.release.0.14.0.rpk",
-      "versionCode": 37,
+      "version": "0.14.1",
+      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
+      "versionCode": 38,
       "updatelogs": [
         {
+          "version": "0.14.1",
+          "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
+        },
+        {
           "version": "0.14.0",
-          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事有时没存上、记事多时可能重启"
+          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事多时可能重启等问题"
         },
         {
           "version": "0.13.0",
@@ -408,13 +428,17 @@
       ]
     },
     "xmb11": {
-      "version": "0.14.0",
-      "file_name": "downloads/com.wristnote.band.release.0.14.0.rpk",
-      "versionCode": 37,
+      "version": "0.14.1",
+      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
+      "versionCode": 38,
       "updatelogs": [
         {
+          "version": "0.14.1",
+          "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
+        },
+        {
           "version": "0.14.0",
-          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事有时没存上、记事多时可能重启"
+          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事多时可能重启等问题"
         },
         {
           "version": "0.13.0",
@@ -483,13 +507,17 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.14.0",
-      "file_name": "downloads/com.wristnote.band.release.0.14.0.rpk",
-      "versionCode": 37,
+      "version": "0.14.1",
+      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
+      "versionCode": 38,
       "updatelogs": [
         {
+          "version": "0.14.1",
+          "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
+        },
+        {
           "version": "0.14.0",
-          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事有时没存上、记事多时可能重启"
+          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事多时可能重启等问题"
         },
         {
           "version": "0.13.0",
@@ -558,13 +586,17 @@
       ]
     },
     "xmrw5": {
-      "version": "0.14.0",
-      "file_name": "downloads/com.wristnote.band.release.0.14.0.rpk",
-      "versionCode": 37,
+      "version": "0.14.1",
+      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
+      "versionCode": 38,
       "updatelogs": [
         {
+          "version": "0.14.1",
+          "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
+        },
+        {
           "version": "0.14.0",
-          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事有时没存上、记事多时可能重启"
+          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事多时可能重启等问题"
         },
         {
           "version": "0.13.0",
@@ -633,13 +665,17 @@
       ]
     },
     "xmrw6": {
-      "version": "0.14.0",
-      "file_name": "downloads/com.wristnote.band.release.0.14.0.rpk",
-      "versionCode": 37,
+      "version": "0.14.1",
+      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
+      "versionCode": 38,
       "updatelogs": [
         {
+          "version": "0.14.1",
+          "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
+        },
+        {
           "version": "0.14.0",
-          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事有时没存上、记事多时可能重启"
+          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事多时可能重启等问题"
         },
         {
           "version": "0.13.0",
@@ -708,13 +744,17 @@
       ]
     },
     "xmws5": {
-      "version": "0.14.0",
-      "file_name": "downloads/com.wristnote.band.release.0.14.0.rpk",
-      "versionCode": 37,
+      "version": "0.14.1",
+      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
+      "versionCode": 38,
       "updatelogs": [
         {
+          "version": "0.14.1",
+          "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
+        },
+        {
           "version": "0.14.0",
-          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事有时没存上、记事多时可能重启"
+          "content": "长记事点屏幕上下翻页，菜单里能跳到任意位置\n字号边调边看，新增「特大」\n长记事打开更快\n修复记事多时可能重启等问题"
         },
         {
           "version": "0.13.0",
