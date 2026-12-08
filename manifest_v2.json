@@ -33,10 +33,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.14.1",
-      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
-      "versionCode": 38,
+      "version": "0.14.2",
+      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
+      "versionCode": 39,
       "updatelogs": [
+        {
+          "version": "0.14.2",
+          "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
+        },
         {
           "version": "0.14.1",
           "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
@@ -112,10 +116,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.14.1",
-      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
-      "versionCode": 38,
+      "version": "0.14.2",
+      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
+      "versionCode": 39,
       "updatelogs": [
+        {
+          "version": "0.14.2",
+          "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
+        },
         {
           "version": "0.14.1",
           "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
@@ -191,10 +199,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.14.1",
-      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
-      "versionCode": 38,
+      "version": "0.14.2",
+      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
+      "versionCode": 39,
       "updatelogs": [
+        {
+          "version": "0.14.2",
+          "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
+        },
         {
           "version": "0.14.1",
           "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
@@ -270,10 +282,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.14.1",
-      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
-      "versionCode": 38,
+      "version": "0.14.2",
+      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
+      "versionCode": 39,
       "updatelogs": [
+        {
+          "version": "0.14.2",
+          "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
+        },
         {
           "version": "0.14.1",
           "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
@@ -349,10 +365,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.14.1",
-      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
-      "versionCode": 38,
+      "version": "0.14.2",
+      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
+      "versionCode": 39,
       "updatelogs": [
+        {
+          "version": "0.14.2",
+          "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
+        },
         {
           "version": "0.14.1",
           "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
@@ -428,10 +448,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.14.1",
-      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
-      "versionCode": 38,
+      "version": "0.14.2",
+      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
+      "versionCode": 39,
       "updatelogs": [
+        {
+          "version": "0.14.2",
+          "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
+        },
         {
           "version": "0.14.1",
           "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
@@ -507,10 +531,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.14.1",
-      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
-      "versionCode": 38,
+      "version": "0.14.2",
+      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
+      "versionCode": 39,
       "updatelogs": [
+        {
+          "version": "0.14.2",
+          "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
+        },
         {
           "version": "0.14.1",
           "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
@@ -586,10 +614,14 @@
       ]
     },
     "xmrw5": {
-      "version": "0.14.1",
-      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
-      "versionCode": 38,
+      "version": "0.14.2",
+      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
+      "versionCode": 39,
       "updatelogs": [
+        {
+          "version": "0.14.2",
+          "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
+        },
         {
           "version": "0.14.1",
           "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
@@ -665,10 +697,14 @@
       ]
     },
     "xmrw6": {
-      "version": "0.14.1",
-      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
-      "versionCode": 38,
+      "version": "0.14.2",
+      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
+      "versionCode": 39,
       "updatelogs": [
+        {
+          "version": "0.14.2",
+          "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
+        },
         {
           "version": "0.14.1",
           "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
@@ -744,10 +780,14 @@
       ]
     },
     "xmws5": {
-      "version": "0.14.1",
-      "file_name": "downloads/com.wristnote.band.release.0.14.1.rpk",
-      "versionCode": 38,
+      "version": "0.14.2",
+      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
+      "versionCode": 39,
       "updatelogs": [
+        {
+          "version": "0.14.2",
+          "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
+        },
         {
           "version": "0.14.1",
           "content": "修复打完字马上退出时，记事可能没存上\n没存完的内容，下次打开会自动补上\n阅读页正文更宽，一行多放一个字"
