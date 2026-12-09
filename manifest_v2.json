@@ -3,7 +3,7 @@
     "id": "com.wristnote.band",
     "restype": "quick_app",
     "name": "腕记",
-    "description": "小米手环上能真正打字的记事本。\n\n- 两套键盘：默认全键盘（喵喵输入法），也可以换成九宫格\n- 九宫格支持简拼（J T 就是「今天」）\n- 两套键盘都会学习：选过的词排前面，上屏后给出联想词和常用标点\n- 搜索标题和正文；批量删除；三种排序；实验功能里有分类、伪装模式、日文键盘\n- 点文字或按住滑动挪光标、撤销、自动保存，写到一半没电也不会丢\n- 英文、数字、标点\n- 导出：二维码扫码带走；配合 AstroBox 插件「腕记同步」，能在手机上读取、复制、导出 Markdown，也能把手机上写好的发到手环\n- 记事只存在手环本机，不联网\n\n适配小米手环 9 / 9 Pro / 10 / 10 NFC / 10 Pro / 11 / 11 NFC，以及 REDMI Watch 5 / 6、Xiaomi Watch S5，同一个安装包按屏幕自适应。每种屏幕都有全键盘和九宫格，在设置里切换。手环 11 在真机上验证过，其余机型在官方模拟器的对应屏幕上验证过。全键盘来自 NEORUAA 的 Vela_input_method（MIT）。",
+    "description": "小米手环上能真正打字的记事本。\n\n- 两套键盘：默认全键盘（喵喵输入法），也可以换成九宫格\n- 九宫格支持简拼（J T 就是「今天」）\n- 两套键盘都会学习：选过的词排前面，上屏后给出联想词和常用标点\n- 搜索标题和正文；批量删除；三种排序；实验功能里有分类、伪装模式、日文键盘\n- 点文字或按住滑动挪光标、撤销、自动保存，写到一半没电也不会丢\n- 英文、数字、标点\n- 导出：二维码扫码带走；配合 AstroBox 插件「腕记同步」，能在手机上读取、复制、导出 Markdown，也能把手机上写好的发到手环\n- 记事只存在手环本机，不联网\n\n适配小米手环 9 / 9 Pro / 10 / 10 NFC / 10 Pro / 11 / 11 NFC，以及 REDMI Watch 5 / 6、Xiaomi Watch S4 / S5，同一个安装包按屏幕自适应。每种屏幕都有全键盘和九宫格，在设置里切换。手环 11 在真机上验证过，其余机型在官方模拟器的对应屏幕上验证过。全键盘来自 NEORUAA 的 Vela_input_method（MIT）。",
     "preview": [
       "media/preview1.png",
       "media/preview2.png",
@@ -33,10 +33,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.14.2",
-      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
-      "versionCode": 39,
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        },
         {
           "version": "0.14.2",
           "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
@@ -116,10 +120,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.14.2",
-      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
-      "versionCode": 39,
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        },
         {
           "version": "0.14.2",
           "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
@@ -199,10 +207,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.14.2",
-      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
-      "versionCode": 39,
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        },
         {
           "version": "0.14.2",
           "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
@@ -282,10 +294,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.14.2",
-      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
-      "versionCode": 39,
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        },
         {
           "version": "0.14.2",
           "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
@@ -365,10 +381,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.14.2",
-      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
-      "versionCode": 39,
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        },
         {
           "version": "0.14.2",
           "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
@@ -448,10 +468,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.14.2",
-      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
-      "versionCode": 39,
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        },
         {
           "version": "0.14.2",
           "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
@@ -531,10 +555,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.14.2",
-      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
-      "versionCode": 39,
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        },
         {
           "version": "0.14.2",
           "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
@@ -614,10 +642,14 @@
       ]
     },
     "xmrw5": {
-      "version": "0.14.2",
-      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
-      "versionCode": 39,
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        },
         {
           "version": "0.14.2",
           "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
@@ -697,10 +729,14 @@
       ]
     },
     "xmrw6": {
-      "version": "0.14.2",
-      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
-      "versionCode": 39,
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        },
         {
           "version": "0.14.2",
           "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
@@ -780,10 +816,14 @@
       ]
     },
     "xmws5": {
-      "version": "0.14.2",
-      "file_name": "downloads/com.wristnote.band.release.0.14.2.rpk",
-      "versionCode": 39,
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        },
         {
           "version": "0.14.2",
           "content": "记事另存一份备份，存储出错时能找回\n圆屏手表的设置键挪到首页按钮那一排\n删除前能看到标题，数字键盘从头显示\n修复长记事丢字、搜索后菜单打不开等问题"
@@ -859,6 +899,39 @@
         {
           "version": "0.8.4",
           "content": "首次上架。"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
+      "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
+      "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "0.15.0",
+      "file_name": "downloads/com.wristnote.band.release.0.15.0.rpk",
+      "versionCode": 40,
+      "updatelogs": [
+        {
+          "version": "0.15.0",
+          "content": "各种屏幕重新排版，新增 Xiaomi Watch S4\n设置键在首页底部，往下翻收起\n设置里加「双重备份」开关，默认开\n修复几处可能丢记事的问题"
         }
       ]
     }
