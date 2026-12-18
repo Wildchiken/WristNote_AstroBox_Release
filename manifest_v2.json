@@ -33,10 +33,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -124,10 +128,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -215,10 +223,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -306,10 +318,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -397,10 +413,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -488,10 +508,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -579,10 +603,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -670,10 +698,14 @@
       ]
     },
     "xmrw5": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -761,10 +793,14 @@
       ]
     },
     "xmrw6": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -852,10 +888,14 @@
       ]
     },
     "xmws5": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -943,10 +983,14 @@
       ]
     },
     "xmws4": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -958,10 +1002,14 @@
       ]
     },
     "xmws441": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
@@ -973,10 +1021,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "0.15.1",
-      "file_name": "downloads/com.wristnote.band.release.0.15.1.rpk",
-      "versionCode": 41,
+      "version": "0.15.2",
+      "file_name": "downloads/com.wristnote.band.release.0.15.2.rpk",
+      "versionCode": 42,
       "updatelogs": [
+        {
+          "version": "0.15.2",
+          "content": "减少打开记事时的闪退\n打开记事时占用内存更少"
+        },
         {
           "version": "0.15.1",
           "content": "打字更跟手，连按字母不再每键都查词\n联想词出得更快\n进入记事页更快\n打字时少写一份备份"
