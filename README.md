@@ -48,7 +48,3 @@
 ## 许可
 
 词库来自 [pinyinjs](https://github.com/sxei/pinyinjs)、[jieba](https://github.com/fxsjy/jieba)、[phrase-pinyin-data](https://github.com/mozillazg/phrase-pinyin-data)，全键盘用的是 NEORUAA 的 [Vela_input_method](https://github.com/NEORUAA/Vela_input_method)。均为 MIT 许可，许可全文在安装包的 `common/legal` 目录。
-
-## 同一作者
-
-同作者「腕账」：手环上几秒记一笔，3元买断
