@@ -26,9 +26,9 @@
   },
   "links": [
     {
-      "icon": "github-logo",
       "title": "反馈问题",
-      "url": "https://github.com/Wildchiken/WristNote_AstroBox_Release/issues"
+      "url": "https://github.com/Wildchiken/WristNote_AstroBox_Release/issues",
+      "icon": "github-logo"
     }
   ],
   "downloads": {
